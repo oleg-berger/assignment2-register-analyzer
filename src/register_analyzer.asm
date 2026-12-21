@@ -70,6 +70,15 @@ main:
     mov rax, [rbx + rcx*8 + 24]
     mov [fifth_value], rax
 
+    mov rax, 25
+    sub rax, 25
+
+    mov ax, 3
+    sub ax, 5
+
+    mov al, 127
+    add al, 1
+
     pop rbx
     xor eax, eax
     ret
